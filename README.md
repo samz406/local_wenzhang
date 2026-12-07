@@ -4,6 +4,7 @@
 
 ## 当前文章
 
+- [智能的两个前沿](./docs/智能的两个前沿/智能的两个前沿.md)
 - [如何把 AI 智能体用到吓人的程度（Claude、Grok Bot、Gemini 等）](./docs/如何把 AI 智能体用到吓人的程度（Claude、Grok Bot、Gemini 等）/如何把 AI 智能体用到吓人的程度（Claude、Grok Bot、Gemini 等）.md)
 - [Claude Code 团队如何做代码审查](./docs/Claude Code 团队如何做代码审查/Claude Code 团队如何做代码审查.md)
 - [学得这么快，别人会以为你在作弊](./docs/学得这么快，别人会以为你在作弊/学得这么快，别人会以为你在作弊.md)
