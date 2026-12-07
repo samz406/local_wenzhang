@@ -4,6 +4,7 @@
 
 ## 当前文章
 
+- [在 AI 时代成为品味引领者](./docs/在 AI 时代成为品味引领者/在 AI 时代成为品味引领者.md)
 - [从零搭建多智能体编排器（下）](./docs/从零搭建多智能体编排器（下）/从零搭建多智能体编排器（下）.md)
 - [智能的两个前沿](./docs/智能的两个前沿/智能的两个前沿.md)
 - [如何把 AI 智能体用到吓人的程度（Claude、Grok Bot、Gemini 等）](./docs/如何把 AI 智能体用到吓人的程度（Claude、Grok Bot、Gemini 等）/如何把 AI 智能体用到吓人的程度（Claude、Grok Bot、Gemini 等）.md)
